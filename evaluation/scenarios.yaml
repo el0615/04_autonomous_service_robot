@@ -1,0 +1,54 @@
+# P4 Evaluation Scenarios
+# Status: DRAFT
+# Source: P4-P5 Verification v1.1
+
+project: P4
+status: DRAFT
+scenario_version: draft_v1
+
+environment:
+  world: warehouse_environment.usd
+  robot: Nova_Carter
+  ros_distro: jazzy
+  map_version: null
+  config_version: null
+
+evaluation:
+  pilot_repetitions: null
+  formal_repetitions: null
+  position_tolerance_m: null
+  yaw_tolerance_deg: null
+  timeout_s: null
+
+scenarios:
+  - id: S1
+    name: open_space
+    purpose: basic_goal_navigation
+    optional: false
+    start_pose: null
+    goal_pose: null
+    obstacle_setup: null
+
+  - id: S2
+    name: narrow_corridor
+    purpose: costmap_and_path_planning
+    optional: false
+    start_pose: null
+    goal_pose: null
+    obstacle_setup: null
+
+  - id: S3
+    name: static_obstacle
+    purpose: avoidance_and_replanning
+    optional: false
+    start_pose: null
+    goal_pose: null
+    obstacle_setup: null
+
+  - id: S4
+    name: dynamic_obstacle_or_sensor_disturbance
+    purpose: robustness
+    optional: true
+    start_pose: null
+    goal_pose: null
+    obstacle_setup: null

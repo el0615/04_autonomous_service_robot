@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<robot name="nova_carter_p4_visual">
+  <link name="chassis_link">
+    <visual>
+      <geometry>
+        <mesh filename="file:///home/el0615/Downloads/nova_carter_reference/nova_carter_description/meshes/chassis_link.obj"/>
+      </geometry>
+    </visual>
+  </link>
+</robot>

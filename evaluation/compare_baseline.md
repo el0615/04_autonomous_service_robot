@@ -3,7 +3,7 @@
 Status: TEMPLATE - NO REAL RESULTS
 
 ## 1. Experiment
-- DN:
+- Experiment ID:
 - Hypothesis:
 - Baseline ID:
 - Modification ID:

@@ -1,7 +1,7 @@
 # P4 Quantitative Verification Protocol
 
 Status: DRAFT
-Source: P4 26DN Roadmap / P4-P5 Verification v1.1
+Source: P4 Roadmap / P4-P5 Verification v1.1
 
 ## 1. Purpose
 
@@ -51,7 +51,7 @@ Mission:
 - End-to-end mission completion rate
 - Failure stage and termination reason
 
-Use only KPIs relevant to each DN.
+Use only KPIs relevant to each experiment.
 Unavailable measurements must be recorded as N/A.
 
 ## 5. Experiment Design

@@ -1,0 +1,8 @@
+===== P4 Ground Truth Measurement =====
+Meters per unit: 1.0
+Selected prims: 1
+
+Prim: /Root/SM_Rackshield_2987/SM_Rackshield_02
+X: min=-11.047 m, max=-9.873 m, size=1.175 m
+Y: min=8.802 m, max=9.150 m, size=0.348 m
+Z: min=-0.000 m, max=0.500 m, size=0.500 m

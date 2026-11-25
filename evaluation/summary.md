@@ -3,7 +3,7 @@
 Status: TEMPLATE - NO REAL RESULTS
 
 ## 1. Experiment Information
-- DN:
+- Experiment ID:
 - Scenario:
 - Protocol Version:
 - Configuration Version:

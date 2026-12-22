@@ -1,0 +1,27 @@
+# ROS 2 workspace outputs and runtime logs
+/ros2_ws/build/
+/ros2_ws/install/
+/ros2_ws/log/
+*.log
+__pycache__/
+
+# DN015 recordings and per-run parameter dumps
+/results/dn015/**/*.mcap
+/results/dn015/**/*.db3
+/results/dn015/**/metadata.yaml
+/results/dn015/oscillation_20*/
+/results/dn015/mppi_params_20*/*.yaml
+!/results/dn015/mppi_params_20*/mppi_*.yaml
+
+# DN015 trial state, traces and exported reports
+/results/dn015/c[0-9][0-9]*/
+/results/dn015/DN015_*.zip
+/results/dn015/DN015_*_20??????_??????_??????/
+/results/dn015/DN015_*_Audit_*.txt
+
+# Local backups and superseded map experiments
+/config/nav2_params.before_*.yaml
+/isaac_sim/warehouse_p4_full.before_*.usd
+/results/path_planning/map_history/full_warehouse_no_step_v[12].pgm
+/results/path_planning/map_history/full_warehouse_no_step_v[12].yaml
+/results/dn015/map_v5/

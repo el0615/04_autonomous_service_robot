@@ -1,4 +1,4 @@
-image: full_warehouse_no_step_v3.pgm
+image: full_warehouse_navigation.pgm
 mode: trinary
 resolution: 0.050
 origin: [-6.357, -31.465, 0]

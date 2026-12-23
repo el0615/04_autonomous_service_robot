@@ -15,9 +15,18 @@ __pycache__/
 
 # DN015 trial state, traces and exported reports
 /results/dn015/c[0-9][0-9]*/
-/results/dn015/DN015_*.zip
-/results/dn015/DN015_*_20??????_??????_??????/
+/results/dn015/**/DN015_*.zip
+/results/dn015/**/*_20??????_??????_??????/
 /results/dn015/DN015_*_Audit_*.txt
+/results/dn015/*/.lock
+/results/dn015/corner_repeat_*/active.txt
+/results/dn015/corner_warehouse_*/DN015_Warehouse_*.csv
+/results/dn015/final_navigation_20??????_??????/
+/results/dn015/final_navigation_20??????_??????.tar.gz
+
+# DN016 behavior tree traces
+/results/dn016/DN016_trace_*.csv
+/results/dn016/DN016_trace_*.zip
 
 # Local backups and superseded map experiments
 /config/nav2_params.before_*.yaml
